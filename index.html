@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>健康生活刊 · 速览天下事 尽在此刻 · 新闻首页</title>
+<meta name="keywords" content="新闻,资讯,今日新闻,热点,健康生活刊,城市民生,教育职场,科技前沿">
+<meta name="description" content="健康生活刊新闻首页，汇聚城市民生、教育职场、科技前沿等频道资讯。国产大模型迭代升级 行业应用加速落地。">
+<style>
+:root{--accent:#0f766e;--dark:#134e4a;--bg:#f2fbf9;--ink:#151b23;--muted:#687382;--line:#e5e8ee;--card:#ffffff;--soft:rgba(0,0,0,.04)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",Arial,sans-serif;font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0}
+ul,ol{list-style:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--dark);color:#fff;font-size:12px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.topbar .l a{color:#fff;opacity:.85;margin-right:14px}
+.topbar .l a:hover{opacity:1;text-decoration:underline;color:#fff}
+.topbar .r{opacity:.85}
+.mast{padding:20px 0 16px}
+.mast .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:36px;font-weight:800;letter-spacing:5px;line-height:1.12}
+.logo em{font-style:normal;color:var(--accent)}
+.logo small{display:block;font-size:12px;font-weight:400;color:var(--muted);letter-spacing:2px;margin-top:6px}
+.mast-right{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.searchbox{display:flex;border:1px solid var(--line);background:#fff;border-radius:999px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.03)}
+.searchbox input{border:0;outline:0;padding:9px 18px;width:230px;font-size:13px;font-family:inherit}
+.searchbox button{border:0;background:var(--accent);color:#fff;padding:0 22px;font-size:13px;cursor:pointer}
+.mast-note{font-size:12px;color:var(--muted)}
+.nav{background:var(--card);border-top:2px solid var(--accent);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:2px}
+.nav a{padding:11px 16px;font-size:15px;font-weight:600;color:#2c3440;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--accent)}
+.nav a.on{color:var(--accent);border-bottom-color:var(--accent)}
+.ticker{background:linear-gradient(90deg,var(--accent),var(--dark));color:#fff}
+.ticker .wrap{display:flex;align-items:center;gap:14px;padding-top:9px;padding-bottom:9px;overflow:hidden}
+.tk-tag{font-weight:700;letter-spacing:2px;white-space:nowrap;border-right:1px solid rgba(255,255,255,.4);padding-right:14px}
+.tk-list{display:flex;gap:22px;flex-wrap:wrap;font-size:13px}
+.tk-list a{color:#fff;opacity:.92}
+.tk-list a:hover{color:#fff;opacity:1;text-decoration:underline}
+.hero{margin-top:22px;display:grid;grid-template-columns:1.4fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.hero.wide{grid-template-columns:1fr}
+.hero.wide .hero-art{display:none}
+.hero-main{padding:26px 26px 22px}
+.kicker{display:inline-block;background:var(--accent);color:#fff;font-size:12px;padding:3px 12px;border-radius:999px;letter-spacing:1px}
+.hero h1{font-size:30px;line-height:1.42;margin-top:14px;font-weight:800;letter-spacing:.3px}
+.meta{font-size:12px;color:var(--muted);margin-top:12px}
+.lead{margin-top:14px;color:#3d4855;font-size:15px;line-height:1.95}
+.hero .rel{margin-top:16px;padding-top:12px;border-top:1px dashed var(--line);display:flex;gap:16px;flex-wrap:wrap;font-size:13px}
+.hero .rel a{color:var(--muted)}
+.hero .rel a:hover{color:var(--accent)}
+.hero-art{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:26px;background:linear-gradient(145deg,var(--accent),var(--dark));color:#fff}
+.hero-art span{font-size:12px;opacity:.82;letter-spacing:2px}
+.hero-art b{font-size:21px;line-height:1.5}
+.hero-art a{color:#fff;margin-top:10px;align-self:flex-start;border-bottom:1px solid rgba(255,255,255,.65);font-size:13px}
+.hero-art a:hover{color:#fff;opacity:.85}
+.layout{margin-top:22px;align-items:start}
+.layout.two{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:24px}
+.layout.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.col{min-width:0}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:20px}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}
+.sec-head h2{font-size:17px;font-weight:800;display:flex;align-items:center;gap:8px}
+.sec-head .bar{display:inline-block;width:4px;height:16px;border-radius:2px;background:var(--accent)}
+.sec-head .more{font-size:12px;color:var(--muted)}
+.sec-head .more:hover{color:var(--accent)}
+.sec .lead-item{font-size:17px;line-height:1.55;font-weight:700;margin-bottom:10px}
+.news-list li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px;display:flex;gap:8px;align-items:baseline;color:#2f3742}
+.news-list li:last-child{border-bottom:0}
+.news-list li::before{content:"·";color:var(--accent);font-weight:800}
+.news-list li a:hover{color:var(--accent)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px;margin-bottom:20px}
+.rank-list li{display:flex;gap:10px;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .rk{flex:0 0 20px;height:20px;border-radius:6px;background:var(--soft);color:var(--muted);font-size:12px;display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.rank-list li:nth-child(-n+3) .rk{background:var(--accent);color:#fff}
+.rank-list a:hover{color:var(--accent)}
+.quick-list li{display:flex;gap:10px;padding:6px 0;font-size:13px;align-items:baseline}
+.quick-list time{flex:0 0 auto;color:var(--accent);font-variant-numeric:tabular-nums;font-size:12px}
+.quick-list a:hover{color:var(--accent)}
+.topic-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.topic-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:78px;padding:10px 12px;border-radius:10px;color:#fff;position:relative;overflow:hidden}
+.topic-card span{font-size:11px;opacity:.85;letter-spacing:1px}
+.topic-card b{font-size:13.5px;line-height:1.4;margin-top:2px}
+.topic-card:hover{color:#fff;opacity:.92}
+.t1{background:linear-gradient(135deg,var(--accent),var(--dark))}
+.t2{background:linear-gradient(135deg,var(--dark),var(--accent))}
+.t3{background:linear-gradient(135deg,var(--accent),#334155)}
+.t4{background:linear-gradient(135deg,#334155,var(--accent))}
+.strip{margin-top:22px}
+.strip .topic-grid{grid-template-columns:repeat(4,1fr)}
+.foot{margin-top:34px;background:var(--card);border-top:1px solid var(--line)}
+.foot-in{display:grid;grid-template-columns:1.5fr 2fr;gap:28px;padding-top:30px;padding-bottom:22px}
+.foot-brand b{font-size:16px;letter-spacing:1px}
+.foot-brand p{color:var(--muted);font-size:12.5px;margin-top:8px;line-height:1.8}
+.foot-links{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 20px;align-content:start}
+.foot-links a{font-size:13px;color:var(--muted)}
+.foot-links a:hover{color:var(--accent)}
+.foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:24px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+@media(max-width:960px){.layout.two,.layout.three{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero-art{display:none}}
+@media(max-width:820px){.nav .wrap{overflow-x:auto;flex-wrap:nowrap}.nav a{white-space:nowrap}.foot-in{grid-template-columns:1fr}.strip .topic-grid{grid-template-columns:repeat(2,1fr)}.mast-right{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><div class="l"><a href="http://sfn0cm.27bysl.cn">设为首页</a><a href="http://szlfs21v.9zjjlh.cn">加入收藏</a><a href="http://s04t3s4h.f53yqt.cn">手机版</a><a href="http://sqbm.0086jgj.cn">客户端下载</a></div><div class="r">2026年12月12日 星期六</div></div></div>
+<header class="mast"><div class="wrap">
+<div class="logo"><em>健康</em>生活刊<small>速览天下事 尽在此刻</small></div>
+<div class="mast-right"><form class="searchbox" onsubmit="return false"><input type="text" placeholder="搜索新闻关键词"><button type="button">搜索</button></form><p class="mast-note">今日已更新 249 条资讯</p></div>
+</div></header>
+<nav class="nav"><div class="wrap"><a class="on" href="http://syhch4.kbedkj.cn">首页</a><a href="http://sivu1y4n.x5xbnn.cn">今日要闻</a><a href="http://sp0hv7dz.0lnhx0.cn">财经观察</a><a href="http://sfl2.wzxnt8.cn">科技前沿</a><a href="http://suz.1a2a5lp.cn">环球视野</a><a href="http://s3uzop.bds4p5.cn">体育竞技</a><a href="http://sv7j1fn.1a2a5gw.cn">文化娱乐</a><a href="http://ssvv2.p0udc2.cn">健康生活</a><a href="http://svrb5zi.4sow2o.cn">教育职场</a><a href="http://ss9bw.9zjjlh.cn">城市民生</a><a href="http://sliak5.tmmwmg.cn">消费出行</a></div></nav>
+<div class="ticker"><div class="wrap"><span class="tk-tag">滚动快讯</span><div class="tk-list"><a href="http://slxg4z.1a2a5gw.cn">国际货币基金组织上调全球增长预期</a><a href="http://sd0jx4j.1a2a5gx.cn">政务服务一网通办再升级 办事效率提高</a><a href="http://siq8.6r0c2pj.cn">国产大模型迭代升级 行业应用加速落地</a><a href="http://sfx8.iu3gdl.cn">区域自贸协定红利持续释放 贸易投资便利化</a><a href="http://sz00.qpd5hv.cn">低空经济加快布局 无人机配送航线开通</a><a href="http://s7p7.ytgoms.cn">社会消费品零售总额保持增长 消费活力释放</a></div></div></div>
+<div class="hero wide"><div class="hero-main"><span class="kicker">科技前沿</span><h1><a href="http://sbuq.cgzh.cn">国产大模型迭代升级 行业应用加速落地</a></h1><p class="meta">2026年12月12日 星期六 09:12 · 本报记者 许静姝 · 来源：本报采编中心</p><p class="lead">据了解，相关工作已进入关键阶段，各项任务正按计划有序推进。多位专家建议，应进一步加强统筹协调，形成推动发展的强大合力。</p><div class="rel"><a href="http://s863hfh.mwfzt4.cn">新型储能技术取得突破 装机规模持续扩大</a><a href="http://sw5qig7.exnm1n.cn">商业航天发射任务圆满成功 星座组网提速</a><a href="http://syxy9m9.d92tjc.cn">量子信息领域研究取得新进展</a></div></div></div>
+<div class="wrap">
+<div class="layout two"><div class="col">
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>城市民生</h2><a class="more" href="http://sz7qrq2.pck4dt.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://sicqo5.8f2k5yf.cn">口袋公园建设加快 推窗见绿出门入园</a></h3><ul class="news-list">
+<li><a href="http://smku.f53yqt.cn">政务服务一网通办再升级 办事效率提高</a></li>
+<li><a href="http://ss1uslb.0jd11z.cn">一刻钟便民生活圈建设扩面 生活更便捷</a></li>
+<li><a href="http://si54.bds4p5.cn">垃圾分类提质增效 绿色理念深入人心</a></li>
+<li><a href="http://s85fy.qpd5hv.cn">城市更新行动扎实推进 老城区焕发新活力</a></li>
+</ul></div></section>
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>教育职场</h2><a class="more" href="http://sslidz.1a2a5ae.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://sri.ybbnkj.cn">高校学科专业结构调整优化 服务国家战略</a></h3><ul class="news-list">
+<li><a href="http://s7gp1.flkb19.cn">义务教育优质均衡发展迈出新步伐</a></li>
+<li><a href="http://snhea.xtl0zt.cn">高校毕业生就业创业服务持续发力</a></li>
+<li><a href="http://sexuc.hadt5s.cn">教师队伍建设改革深化 待遇保障改善</a></li>
+<li><a href="http://s5d4a.vz0op9.cn">中小学课后服务提质增效 学生负担减轻</a></li>
+</ul></div></section>
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>科技前沿</h2><a class="more" href="http://sz720tdf.yomr2p.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://sksn.gdc3wb.cn">商业航天发射任务圆满成功 星座组网提速</a></h3><ul class="news-list">
+<li><a href="http://s8epf9.k5x6c3.cn">智能网联汽车示范应用扩围 测试道路延长</a></li>
+<li><a href="http://sm4.k4x835.cn">新型储能技术取得突破 装机规模持续扩大</a></li>
+<li><a href="http://sm5cqhio.wvrqd5.cn">低空经济加快布局 无人机配送航线开通</a></li>
+<li><a href="http://s7b8.bpecyy.cn">国产大模型迭代升级 行业应用加速落地</a></li>
+</ul></div></section>
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>体育竞技</h2><a class="more" href="http://s4y9401.c5t3m6d.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://sj3.72srzs.cn">体育场馆免费低收费开放 惠民举措落地</a></h3><ul class="news-list">
+<li><a href="http://sdrc.1a2a5lp.cn">青少年足球联赛体系完善 后备人才培养提速</a></li>
+<li><a href="http://ssm.d3m1md.cn">国家队冬训全面展开 备战新周期大赛</a></li>
+<li><a href="http://s2sdah.s4nl2s.cn">全民健身赛事蓬勃开展 参与热情高涨</a></li>
+<li><a href="http://sbhka7l.mwfzt4.cn">职业联赛新赛季赛程公布 赛制优化升级</a></li>
+</ul></div></section>
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>环球视野</h2><a class="more" href="http://sd4.s4nl2s.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://s6t0.8f2f5yx.cn">国际大宗商品价格波动 市场关注供需</a></h3><ul class="news-list">
+<li><a href="http://s9u.8f2i5yr.cn">亚太经贸合作深化 产业链联系更紧密</a></li>
+<li><a href="http://sf6.vz0op9.cn">共建一带一路合作项目稳步推进</a></li>
+<li><a href="http://savbbs.4tp1ef.cn">中欧班列开行量创新高 物流效率提升</a></li>
+<li><a href="http://s25t.wuunuo.cn">国际货币基金组织上调全球增长预期</a></li>
+</ul></div></section>
+<section class="sec"><div class="sec-head"><h2><i class="bar"></i>文化娱乐</h2><a class="more" href="http://sk94.8f2d5yh.cn">更多 →</a></div>
+<div class="sec-body"><h3 class="lead-item"><a href="http://s9gb.cgzh.cn">国家话剧院新排剧目首演 观众好评如潮</a></h3><ul class="news-list">
+<li><a href="http://sun.bpecyy.cn">传统戏曲进校园 传承优秀传统文化</a></li>
+<li><a href="http://swnikau.qpd5hv.cn">博物馆夜场开放受欢迎 文旅融合添活力</a></li>
+<li><a href="http://sqaa5.pqhqde.cn">现实主义题材剧集热播 引发广泛讨论</a></li>
+<li><a href="http://sabcl1x.k4x835.cn">全民阅读活动深入开展 书香氛围浓厚</a></li>
+</ul></div></section>
+</div><div class="col side">
+<section class="panel"><div class="sec-head"><h2><i class="bar"></i>热点排行</h2><a class="more" href="http://sn2ov.1a2a5ae.cn">榜单 →</a></div><ol class="rank-list">
+<li><span class="rk">1</span><a href="http://sfd8xh.xiutkm.cn">主要经济指标稳中有升 发展韧性持续显现</a></li>
+<li><span class="rk">2</span><a href="http://sv5wp.7q4s1nd.cn">药品集中带量采购扩围 群众用药负担减轻</a></li>
+<li><span class="rk">3</span><a href="http://s8fpm.1a2a5gx.cn">中小学课后服务提质增效 学生负担减轻</a></li>
+<li><span class="rk">4</span><a href="http://scdmg6l.myx68e.cn">全国统一大市场建设加快推进 要素流动更加顺畅</a></li>
+<li><span class="rk">5</span><a href="http://srnlof.8f2b5yz.cn">社区健身设施不断完善 全民健身蔚然成风</a></li>
+<li><span class="rk">6</span><a href="http://szl23xu.9zjjlh.cn">制造业PMI回升 企业预期有所改善</a></li>
+<li><span class="rk">7</span><a href="http://seci.6grrwi.cn">政务服务一网通办再升级 办事效率提高</a></li>
+<li><span class="rk">8</span><a href="http://sqk8pm.tbwdib.cn">教育数字化战略行动深入实施 资源共享</a></li>
+<li><span class="rk">9</span><a href="http://sp26clvl.x5xbnn.cn">央行灵活开展公开市场操作 流动性合理充裕</a></li>
+<li><span class="rk">10</span><a href="http://suij.zd3swg.cn">青少年足球联赛体系完善 后备人才培养提速</a></li>
+</ol></section>
+<section class="panel"><div class="sec-head"><h2><i class="bar"></i>24小时快讯</h2><a class="more" href="http://slrb.qlb31v.cn">更多 →</a></div><ul class="quick-list">
+<li><time>08:50</time><a href="http://sdpl5b.f53yqt.cn">全民健身赛事蓬勃开展 参与热情高涨</a></li>
+<li><time>20:35</time><a href="http://s4t6s0.72srzs.cn">地铁新线路开通试运营 出行更加便利</a></li>
+<li><time>12:17</time><a href="http://s00cb009.w09t8t.cn">政务服务一网通办再升级 办事效率提高</a></li>
+<li><time>15:42</time><a href="http://s9x34wvu.x3snvx.cn">义务教育优质均衡发展迈出新步伐</a></li>
+<li><time>06:40</time><a href="http://sdslgh.flkb19.cn">商业航天发射任务圆满成功 星座组网提速</a></li>
+<li><time>07:35</time><a href="http://se0.rmx2oa.cn">职业联赛新赛季赛程公布 赛制优化升级</a></li>
+<li><time>13:06</time><a href="http://sbzu6i.wuunuo.cn">紧密型县域医共体建设提速 基层就医更方便</a></li>
+<li><time>08:44</time><a href="http://sg0c5e.mwfzt4.cn">外资看好中国市场 实际使用外资稳步增长</a></li>
+</ul></section>
+</div></div>
+<div class="strip"><section class="panel"><div class="sec-head"><h2><i class="bar"></i>专题策划</h2><a class="more" href="http://sz9t0j.ybbskj.cn">全部专题 →</a></div><div class="topic-grid">
+<a class="topic-card t1" href="http://s0au5.bds4p5.cn"><span>专题 1</span><b>城市更新看变化</b></a>
+<a class="topic-card t2" href="http://sp2.y3pcz3.cn"><span>专题 2</span><b>乡村全面振兴</b></a>
+<a class="topic-card t3" href="http://s2arohq.k5x6c3.cn"><span>专题 3</span><b>高质量发展观察</b></a>
+<a class="topic-card t4" href="http://sqomqc.azanlz.cn"><span>专题 4</span><b>扩大内需新举措</b></a>
+</div></section></div>
+</div>
+<footer class="foot"><div class="wrap foot-in">
+<div class="foot-brand"><b>健康生活刊</b><p>健康生活刊致力于为读者提供及时、全面、有深度的新闻资讯。速览天下事 尽在此刻。</p></div>
+<div class="foot-links"><a href="http://s4waki.bpqoqe.cn">关于我们</a><a href="http://s5u0.72srzs.cn">联系方式</a><a href="http://s5k.rmx2oa.cn">版权声明</a><a href="http://s8sbfst.0086jgj.cn">广告服务</a><a href="http://sk8.8f2k5yf.cn">用户协议</a><a href="http://sj177l1.hadt5s.cn">隐私政策</a><a href="http://sfcm52q.bpecyy.cn">意见反馈</a><a href="http://sc0kmx.0086jgj.cn">帮助中心</a></div>
+</div><div class="wrap foot-bottom"><span>© 2026 健康生活刊 版权所有</span><span>本页为演示内容，所有链接仅为示例</span></div></footer>
+</body>
+</html>
